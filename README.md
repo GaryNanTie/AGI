@@ -259,3 +259,7 @@ novel reasoning model defined implicitly.
 
 
 ‘Formal Chain-of-Thought vIa OHTT’ DOI: 10.13140/RG.2.2.12285.52966/1
+
+
+‘An Interchange Law for OHTT Chain-of-Thought’
+DOI:10.5281/zenodo.24228988
