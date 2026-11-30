@@ -268,3 +268,15 @@ DOI:10.5281/zenodo.24228988
 
 ‘Cut verification in LLM reasoning’
 DOI:10.13140/RG.2.2.29159.41122
+
+
+‘The Art of Knowing Otherwise’
+DOI:10.13140/RG.2.2.20335.06566
+Open Horn Type Theory (OHTT) has an implicit deep learning large language model semantics that provides a constructive, proof-relevant, auditable mathematical foundation for:
+
+* Causality: Understanding why something happens, rather than merely observing correlations. 
+* Counterfactual reasoning: Exploring what might have happened had circumstances been different. 
+* Abduction: Discovering explanations for observations and contradictions. 
+* Swarm epistemology: Turning multiple perspectives, experiences, disagreements, and witnesses into collective knowledge, an intelligence that is not simply the ability to establish what is true, but also the ability to recognize what is unknown, imagine what could be otherwise, and discover why.
+
+  
