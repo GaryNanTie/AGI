@@ -243,7 +243,7 @@ Beyond merely predicting text the novel architecture explicitly constructs seman
 ‘From the machine I think, therefore I am
 ex machina cogito, ergo sum
 Thinking machine genesis’
-DOI:10.13140/RG.2.2.10580.77440
+DOI:10.13140/RG.2.2.10580.77440/1
 A semiotic LLM semantics of a dependent type theory.
 
 
